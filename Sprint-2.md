@@ -18,6 +18,7 @@
  - 5.1 Commit Logs and References	12
  - 5.2 Discussion and Reviews	13
 - 6. Conclusion	13
+- 7. References
 
 
 1. **Introduction**
@@ -142,3 +143,15 @@ Code reviews and discussions are conducted via pull requests. All commits are re
 
 6. **Conclusion**
 This report provides a structured approach to system modeling and design for the E-Commerce Platform. The diagrams and explanations demonstrate the logical flow of system functionalities, ensuring alignment with software engineering best practices.
+
+7. **References**
+
+- Sommerville, I. (2015). Software Engineering (10th ed.). Pearson.
+
+- IEEE. (1998). IEEE 830-1998 - Recommended Practice for Software Requirements Specifications. Retrieved from https://standards.ieee.org/standard/830-1998.html
+
+- OWASP Foundation. (2023). OWASP Top Ten - Security Standards. Retrieved from https://owasp.org/www-project-top-ten/
+
+- Nielsen Norman Group. (2022). E-Commerce Usability Guidelines. Retrieved from https://www.nngroup.com/articles/ecommerce-usability/
+
+- Chaffey, D. (2021). Digital Business and E-Commerce Management: Strategy, Implementation, and Practice (7th ed.). Pearson.
