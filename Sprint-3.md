@@ -1,1 +1,0 @@
-The next release will introduce enhanced order tracking, improved search filters, and additional seller analytics features. A milestone for Sprint 3 will be added here.
